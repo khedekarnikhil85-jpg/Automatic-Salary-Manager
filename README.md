@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🚀 Automatic Salary Manager
 
 A smart and simple web-based application to manage monthly salary, track expenses, monitor budgets, and get financial guidance.
@@ -27,13 +26,13 @@ A smart and simple web-based application to manage monthly salary, track expense
 1. Clone the repository:
 
 ```bash
-git clone
+git clone https://github.com/khedekarnikhil85-jpg/Automatic-Salary-Manager.git
 ```
 
 2. Open the project folder:
 
 ```bash
-cd smart-menegar
+cd Automatic-Salary-Manager
 ```
 
 3. Create virtual environment:
@@ -78,6 +77,3 @@ http://127.0.0.1:5000
 Nikhil Khedekar
 
 **Project:** Automatic Salary Manager
-=======
-# Automatic-Salary-Manager
->>>>>>> 61d5b26a69154696d698a3058bb7d7a27160c581
