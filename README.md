@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚀 Automatic Salary Manager
 
 A smart and simple web-based application to manage monthly salary, track expenses, monitor budgets, and get financial guidance.
@@ -77,3 +78,6 @@ http://127.0.0.1:5000
 Nikhil Khedekar
 
 **Project:** Automatic Salary Manager
+=======
+# Automatic-Salary-Manager
+>>>>>>> 61d5b26a69154696d698a3058bb7d7a27160c581
